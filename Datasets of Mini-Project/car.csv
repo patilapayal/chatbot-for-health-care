@@ -1,0 +1,11 @@
+car,country,fuel_type,price_range,car_type
+Peugeot E-208,france,electric,"(30, 70)",popular
+Peugeot 301,france,gasoline,"(30, 70)",popular
+Mercedes A-Class,germany,gasoline,"(70, 180)",luxury
+Mercedes S-Class,germany,gasoline,"(180, 600)",luxury
+Tesla Model 3,usa,electric,"(70, 180)",luxury
+Tesla Model S,usa,electric,"(180, 600)",luxury
+Audi RS3,germany,gasoline,"(180, 600)",sport
+Audi A4,germany,gasoline,"(70, 180)",sport
+Toyota Hilux,japan,diesel,"(70, 180)",commercial
+Toyota Yaris,japan,gasoline,"(30, 70)",commercial
